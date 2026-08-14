@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Viva Nogtiki — маникюр и педикюр с бережным сервисом и понятными ценами." />
+    <meta property="og:title" content="Viva Nogtiki — маникюр, который хочется рассматривать" />
+    <meta property="og:description" content="Выберите услугу и удобное время онлайн." />
+    <meta property="og:image" content="assets/works/milk-bear.png" />
+    <title>Viva Nogtiki — студия маникюра</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Viva Nogtiki, главная">Viva <em>Nogtiki</em></a>
+      <nav aria-label="Основная навигация"><a href="#works">Работы</a><a href="#prices">Прайс</a><a href="#about">О студии</a></nav>
+      <a class="header-book" href="booking.html" data-event="click_booking">Записаться <span>↗</span></a>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Студия маникюра</p>
+          <h1>Маникюр, который хочется <i>рассматривать</i>.</h1>
+          <p class="lead">Чистая форма, стойкое покрытие и дизайн, в котором узнаётся ваше настроение.</p>
+          <div class="hero-actions"><a class="button" href="booking.html" data-event="click_booking">Выбрать время <span>→</span></a><a class="text-link" href="#works">Посмотреть работы <span>↓</span></a></div>
+          <div class="trust"><strong>4.9 <span>★</span></strong><p>оценка гостей<br /><b>500+</b> визитов с любовью к деталям</p></div>
+        </div>
+        <figure class="hero-image reveal"><img src="assets/works/milk-bear.png" alt="Нежный молочный маникюр" fetchpriority="high" /><figcaption>01 / soft &amp; clean</figcaption></figure>
+        <div class="hero-phrase" aria-hidden="true">Viva<br />your<br /><i>hands</i></div>
+      </section>
+
+      <section class="principles" aria-label="Наши принципы">
+        <article><span>01</span><h2>Чистый<br />инструмент</h2><p>Каждый комплект проходит многоэтапную обработку.</p></article>
+        <article><span>02</span><h2>Носка<br />до 4 недель</h2><p>Работаем на профессиональных материалах.</p></article>
+        <article><span>03</span><h2>Честная<br />гарантия</h2><p>Если что-то пойдёт не так — бережно исправим.</p></article>
+      </section>
+
+      <section class="works section" id="works">
+        <div class="section-top reveal"><p class="eyebrow">[ Портфолио ]</p><h2>Ваши руки —<br /><i>наша галерея.</i></h2><p>Не ищем «идеальные» ногти. Создаём те, которые подходят именно вам.</p></div>
+        <div class="filters" aria-label="Фильтры работ"><button class="active" data-filter="all">Все работы</button><button data-filter="nude">Нюд</button><button data-filter="design">Дизайн</button><button data-filter="long">Длинные</button></div>
+        <div class="gallery">
+          <button class="work-card tall reveal" data-category="nude" data-image="assets/works/milk-bear.png" aria-label="Открыть работу Soft milk"><img src="assets/works/milk-bear.png" alt="Нежный маникюр в молочном оттенке" /><span>Soft milk <b>Нюд</b></span></button>
+          <button class="work-card reveal" data-category="design" data-image="assets/works/chrome-drops.png" aria-label="Открыть работу Chrome drops"><img loading="lazy" src="assets/works/chrome-drops.png" alt="Светлый маникюр с хромом и цветными каплями" /><span>Chrome drops <b>Дизайн</b></span></button>
+          <button class="work-card reveal" data-category="long design" data-image="assets/works/orange-wave.png" aria-label="Открыть работу Orange wave"><img loading="lazy" src="assets/works/orange-wave.png" alt="Яркий оранжевый маникюр с волнистым дизайном" /><span>Orange wave <b>Дизайн</b></span></button>
+          <button class="work-card wide reveal" data-category="long" data-image="assets/works/floral-stiletto.png" aria-label="Открыть работу Floral stiletto"><img loading="lazy" src="assets/works/floral-stiletto.png" alt="Длинные ногти с цветочным дизайном" /><span>Floral stiletto <b>Длинные</b></span></button>
+        </div>
+        <a class="gallery-cta" href="booking.html" data-event="click_booking">Хочу так же <span>→</span></a>
+      </section>
+
+      <section class="pricing section" id="prices">
+        <div class="section-top reveal"><p class="eyebrow">[ Услуги и цены ]</p><h2>Всё ясно<br /><i>до записи.</i></h2></div>
+        <div class="price-list reveal">
+          <a href="booking.html?service=classic"><span><b>Маникюр без покрытия</b><small>60 минут</small></span><strong>1 500 ₽</strong><i>↗</i></a>
+          <a href="booking.html?service=gel"><span><b>Маникюр + гель-лак</b><small>90 минут</small></span><strong>2 500 ₽</strong><i>↗</i></a>
+          <a href="booking.html?service=strong"><span><b>Маникюр + укрепление</b><small>120 минут</small></span><strong>3 000 ₽</strong><i>↗</i></a>
+          <a href="booking.html?service=pedi"><span><b>Педикюр</b><small>60 минут</small></span><strong>2 000 ₽</strong><i>↗</i></a>
+          <a href="booking.html?service=pedigel"><span><b>Педикюр + покрытие</b><small>90 минут</small></span><strong>3 000 ₽</strong><i>↗</i></a>
+        </div>
+      </section>
+
+      <section class="about section" id="about"><div class="about-card reveal"><p class="eyebrow">[ Важно знать ]</p><h2>Красиво —<br />это когда <i>спокойно.</i></h2><p>Мы не торопим, не навязываем дизайн и всегда рассказываем, что делаем. Выбирайте мастера и время онлайн — без звонков администратору.</p><a class="text-link" href="booking.html">Перейти к записи <span>→</span></a></div><figure class="about-image reveal"><img loading="lazy" src="assets/works/floral-stiletto.png" alt="Детальный цветочный дизайн ногтей" /></figure></section>
+
+      <section class="final-cta"><p class="eyebrow">[ Viva Nogtiki ]</p><h2>Оставьте час<br />для <i>себя.</i></h2><p>Свободное время видно сразу. Запись займёт меньше минуты.</p><a class="button button-light" href="booking.html" data-event="click_booking">Записаться онлайн <span>→</span></a></section>
+    </main>
+    <footer><a class="brand" href="#top">Viva <em>Nogtiki</em></a><p>Маникюр, в котором удобно быть собой.</p><a href="tel:+70000000000" data-event="click_phone">+7 (000) 000-00-00</a><small>Контакты и адрес заполняются при запуске сайта.</small></footer>
+    <div class="mobile-bar"><a href="tel:+70000000000" aria-label="Позвонить" data-event="click_phone">☎</a><a href="booking.html" data-event="click_booking">Записаться</a></div>
+    <dialog class="lightbox"><button aria-label="Закрыть просмотр">×</button><img src="" alt="" /></dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
